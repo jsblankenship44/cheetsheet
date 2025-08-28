@@ -1,0 +1,62 @@
+body{
+    background-color: darkgrey;
+}
+
+/* Headings Styling */
+h1{
+    color: darkblue;
+    font-family: 'fascinate', Arial, sans-serif ;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 50px;
+    text-decoration: underline;
+    text-align: center;
+    text-shadow: lightgreen 5px 2px;
+}
+
+h2{
+    color: gold;
+    text-decoration: underline dotted green;
+    text-align: center;
+}
+
+/*Nav Styling*/
+nav{
+    text-align: center;
+}
+
+a{
+    color: springgreen;
+}
+
+a:hover{
+    color: darkgreen;
+}
+
+nav a{
+    background-color: darkblue;
+    padding: 10px;
+}
+
+
+/*Table Styling*/
+.tables{
+    border: 3px solid darkgreen;
+    width: 650px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+thead{
+    color: whitesmoke;
+    background-color: darkblue;
+}
+
+td{
+    border-bottom: 2px solid green;
+}
+
+.tags{
+    font-family: 'nunito sans', sans-serif;
+    background-color: whitesmoke;
+}
